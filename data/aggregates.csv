@@ -1,0 +1,6 @@
+configuration,calls,questions,input_token_sum,first_content_question_median_sum_ms,completion_question_median_sum_ms,whole_review_questions
+Tenconic,48,16,14844,2615.1165,8692.0538,15
+Chroma K=1,48,16,17499,3790.7396,8799.0834,9
+Chroma K=4,48,16,31017,4241.7646,12154.7682,13
+Chroma K=12,48,16,52023,6151.8393,14354.4206,14
+Eligible originals,48,16,52701,5586.7973,13649.0302,14
